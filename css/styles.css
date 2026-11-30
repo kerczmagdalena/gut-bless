@@ -344,10 +344,25 @@ h2,
   transition: transform 0.6s ease;
 }
 
-.pos-modlitwa { object-position: 36% 18%; }
-.pos-lilia { object-position: 38% 22%; }
-.pos-galazka { object-position: 42% 16%; }
-.pos-swiatlo { object-position: 50% 30%; }
+.pos-jezioro { object-position: center 46%; }
+.pos-popiersie { object-position: 42% 34%; }
+.pos-lilia { object-position: 40% 28%; }
+.pos-kwiaty { object-position: center 46%; }
+.pos-putto { object-position: 58% 30%; }
+.pos-modlitwa { object-position: 38% 24%; }
+
+.plate-hero .plate-window {
+  aspect-ratio: 9 / 16;
+}
+
+.plate-aside {
+  width: min(42%, 150px);
+  margin: 20px 0 0;
+}
+
+.plate-aside .plate-window {
+  aspect-ratio: 3 / 4.1;
+}
 
 .plate figcaption,
 .plate .label {
@@ -359,7 +374,8 @@ h2,
 }
 
 .label-card:hover .plate-window img,
-.plate-hero:hover .plate-window img {
+.plate-hero:hover .plate-window img,
+.plate-aside:hover .plate-window img {
   transform: scale(1.04);
 }
 
@@ -591,7 +607,7 @@ section[id] {
   }
 
   .hero-grid {
-    grid-template-columns: minmax(0, 1fr) 260px;
+    grid-template-columns: minmax(0, 1fr) 280px;
     grid-template-areas:
       "intro plate"
       "rest plate";
@@ -604,8 +620,22 @@ section[id] {
   .hero-rest { grid-area: rest; align-self: start; }
   .plate-hero {
     grid-area: plate;
-    width: 260px;
+    width: 280px;
     margin: 0;
+  }
+
+  .method-head {
+    max-width: none;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 160px;
+    gap: 36px;
+    align-items: end;
+  }
+
+  .plate-aside {
+    width: 160px;
+    margin: 0;
+    justify-self: end;
   }
 
   .hero h1 {
