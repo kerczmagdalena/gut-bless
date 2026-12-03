@@ -1,6 +1,6 @@
 # Gut bless
 
-Strona statyczna marki Gut bless — ręcznie gotowane rosoły w słoikach. GitHub Pages serwuje pliki z katalogu głównego gałęzi `main`.
+Strona statyczna Gut bless — długogotowany rosół w słoiku, dropy i dowóz po Warszawie. Domena `gutbless.pl` wskazuje na GitHub Pages z katalogu głównego gałęzi `main`.
 
 - `index.html` — cała strona
 - `css/styles.css` — style
